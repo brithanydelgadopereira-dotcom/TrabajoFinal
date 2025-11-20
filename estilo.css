@@ -1,0 +1,17 @@
+#cuadro1, #cuadro2 {
+    width: 400px;
+    height: 300px;
+    margin-top: 20px;
+    border: 1px solid black;
+}
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#cabecera{
+    
+    background-color: #ffd0ff;
+    padding: 10px; /*margen-interno*/
+    color: #ad19da;
+}
